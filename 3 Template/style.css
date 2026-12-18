@@ -1,0 +1,376 @@
+* {
+  padding: 0;
+  margin: 0;
+
+}
+
+.container {
+  width: 100%;
+  max-width: 965px;
+  padding: 0px 20px;
+  margin: 0 auto;
+}
+
+
+
+img {
+  width: 100%;
+  border: none;
+  vertical-align: middle;
+  display: block;
+}
+
+/* navbar start */
+
+a {
+  text-decoration: none;
+}
+
+#navbar {
+  position: fixed;
+  width: 100%;
+  top: 0px;
+  left: 0px;
+  background-color: white;
+}
+
+
+.navbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: large;
+
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+
+
+
+
+
+#navbar .left-inner div>a {
+  text-decoration: none;
+  color: black;
+
+}
+
+#navbar .left-inner:hover {
+  background-color: rgb(128, 128, 128);
+  color: black;
+
+
+}
+
+
+#navbar .right-inner>ul>li {
+  display: inline-block;
+
+  background-color: white;
+
+  padding: 16px 16px;
+
+
+}
+
+#navbar .left-inner {
+  padding: 16px 16px;
+  padding-left: 20px;
+
+}
+
+#navbar .right-inner>ul>li>a {
+  padding: 16px 16px;
+  color: black;
+
+}
+
+#navbar .right-inner>ul>li>a:hover {
+  background-color: rgb(128, 128, 128);
+  color: black;
+}
+
+
+.inner-home {
+
+  min-height: 700px;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner-home h1 {
+  color: #f1f1f1;
+
+}
+
+.inner-home .br {
+  background-color: black;
+  color: #ffff;
+  padding: 10px;
+  margin-right: 10px;
+
+}
+
+#Projects .inner-wrap .start-Projects {
+  margin-top: 80px;
+  margin-bottom: 50px;
+  border-bottom: solid;
+  padding-bottom: 20px;
+  font-family: 'Segoe UI', arial, sans-serif;
+
+}
+
+#Projects .inner-wrap .homes-image-with-content {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#Projects .inner-wrap .image-with-content {
+  width: calc(25% - 10px);
+
+}
+
+#Projects .inner-wrap .image-with-content .image-1 {
+  background-image: url(Summer\ House.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#Projects .inner-wrap .image-with-content .image-1 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content {
+  width: calc(25% - 10px);
+
+}
+
+#Projects .inner-wrap .image-with-content .image-2 {
+  background-image: url(Brick\ House.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+#Projects .inner-wrap .image-with-content .image-2 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content {
+  width: calc(25% - 10px);
+
+}
+
+#Projects .inner-wrap .image-with-content .image-3 {
+  background-image: url(Renovated.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+#Projects .inner-wrap .image-with-content .image-3 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content {
+  width: calc(25% - 10px);
+
+}
+
+#Projects .inner-wrap .image-with-content .image-4 {
+  background-image: url(Barn\ House.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#Projects .inner-wrap .image-with-content .image-4 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content .image-5 {
+  background-image: url(Summer\ House\ 2.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#Projects .inner-wrap .image-with-content .image-5 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content .image-6 {
+  background-image: url(Barn\ House\ 2.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#Projects .inner-wrap .image-with-content .image-6 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content .image-7 {
+  background-image: url(Renovated\ 2.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#Projects .inner-wrap .image-with-content .image-7 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#Projects .inner-wrap .image-with-content .image-8 {
+  background-image: url(Brick\ House\ 2.jpg);
+  height: 200px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#Projects .inner-wrap .image-with-content .image-8 span {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  display: inline-block;
+}
+
+#About .inner-wrap .about-start {
+  margin-top: 80px;
+  margin-bottom: 50px;
+  border-bottom: solid;
+  padding-bottom: 20px;
+  font-family: 'Segoe UI', arial, sans-serif;
+
+
+}
+
+#About .inner-wrap .start-image-content  {
+
+  width: 100%;
+  justify-content: start;
+  margin-top: 50px;
+display:flex; 
+gap: 20px;
+
+
+
+}
+#About .inner-wrap .start-image-content .about-image-content {
+  width: calc(25% - 20px);
+  
+}
+
+#About .inner-wrap .about-image-content div {
+  margin-bottom: 10px;
+  margin-top: 10px;
+
+}
+
+#About .inner-wrap .about-image-content div {
+  margin-top: 30px;
+  display: block;
+  
+
+}
+
+#About .inner-wrap .about-image-content div>a {
+  width: calc(100%);
+  color: black;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 39%;
+  padding-right: 39%;
+
+  background-color: #f1f1f1;
+
+
+
+
+
+
+
+
+}
+#Contact .inner-wrap .contact-start {
+  margin-top: 50px;
+  padding-bottom: 20px;
+  border-bottom: solid;
+  margin-bottom: 30px;
+}
+#Contact .inner-wrap .contact-end {
+  width: 100%;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  margin-top: 20px;
+  padding-left: 10px;
+
+}
+#Contact .inner-wrap   .send-button  {
+ padding: 10px;
+   margin-top: 20px;
+   background-color: black;
+   color: white;
+}
+.footer .footer-image {
+  margin-top: 50px;
+}
+.footer .footer-end {
+  margin-top: 20px;
+  padding-top:20px;
+  padding-bottom: 20px;
+  text-align: center;
+  background-color: black;
+  color: white;
+}
+.footer .footer-end a{
+  text-decoration: none;
+  color: white;
+text-decoration: underline;
+}
+
+
+

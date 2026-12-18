@@ -1,0 +1,724 @@
+/* it is apply at all */
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding-top: 3px;
+    padding-bottom: 4px;
+    margin: 0 auto;
+}
+
+
+
+img {
+    width: 100%;
+    border: none;
+    vertical-align: middle;
+    display: block;
+}
+
+/* navbar start */
+a {
+    text-decoration: none;
+}
+
+li ul.dropdown {
+    transition: all 0.3s ease;
+}
+
+#navbar>ul {
+    background-color: black;
+    font-size: x-large;
+
+
+}
+
+
+#navbar>ul>li {
+    display: inline-block;
+    background-color: black;
+    padding: 0px 5px 0px 5px;
+    margin-left: 30px;
+}
+
+#navbar>ul>li>a {
+    color: white;
+    font-size: 18px;
+    padding: 15px 24px;
+    display: inline-block;
+}
+
+
+#navbar>ul>li>a:hover {
+    background-color: #F1F1F1;
+    color: black;
+}
+
+.more {
+    position: relative;
+}
+
+li>ul {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    z-index: 1;
+}
+
+li>ul>li {
+    display: block;
+}
+
+li>ul>li>a {
+    color: black;
+    background-color: white;
+}
+
+li>ul>li>a:hover {
+    background-color: #ffffff;
+}
+
+
+li:hover ul {
+    display: block;
+}
+
+ul.dropdown {
+    list-style: none;
+    margin: 0;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top: 4px solid #d8207f;
+}
+
+ul.dropdown>li:last-child {
+    padding-bottom: 0;
+}
+
+ul.dropdown>li a {
+    font-size: 18px;
+    padding: 14px 20px;
+    display: block;
+}
+
+
+
+ul.dropdown>li a:hover {
+    background-color: #ccc;
+    color: black;
+
+
+
+
+}
+
+/* Image animation */
+
+.imagecenter {
+    overflow: hidden;
+
+
+}
+
+.centerimg {
+    width: 100%;
+    height: 632px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex: 1 0 100%;
+
+
+
+}
+
+.centerimg:nth-child(1) {
+
+    background-image: url(w3school\ 1.jpg);
+    color: white;
+    text-align: center;
+
+
+
+}
+
+.centerimg:nth-child(2) {
+
+    background-image: url(w3school\ 2.jpg);
+    text-align: center;
+    color: white;
+}
+
+.centerimg:nth-child(3) {
+
+    background-image: url(w3school\ 3.jpg);
+    text-align: center;
+    color: white;
+
+}
+
+.slideshow {
+    display: flex;
+    width: 1300;
+    animation: slide 12s infinite;
+
+
+}
+
+.centerimg {
+    position: relative;
+}
+
+.centerimg .content {
+    position: absolute;
+    bottom: 0;
+    padding: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(0%);
+    }
+
+    20% {
+        transform: translateX(0%);
+    }
+
+    33% {
+        transform: translateX(-100%);
+    }
+
+    53% {
+        transform: translateX(-100%);
+    }
+
+    66% {
+        transform: translateX(-200%);
+    }
+
+    100% {
+        transform: translateX(-200%);
+    }
+}
+
+
+
+
+/* threecolumn  start*/
+
+
+
+
+
+.full-width-wrapper {
+    padding: 50px 9px;
+}
+
+.full-width-wrapper .content {
+    text-align: center;
+}
+
+.full-width-wrapper .content h2 {
+    margin-bottom: 20px;
+}
+
+.full-width-wrapper .content p {
+    margin-bottom: 20px;
+
+
+}
+
+.threecolumn .inner-wrapper .card-wrapper .card-inner {
+    width: 100%;
+    text-align: center;
+    padding: 0px 35px;
+}
+
+.threecolumn .inner-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.threecolumn .inner-wrapper .card-wrapper {
+    width: calc(33.333% - 35px);
+
+}
+
+/* .content-with-image start */
+.content-with-image {
+    background-color: black;
+    padding: 50px 9px;
+
+}
+
+.content-with-image .card-inner .top {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+
+}
+
+.content-with-image .card-inner .top h1 {
+    padding-bottom: 20px;
+}
+
+.content-with-image .card-inner .middle {
+    background-color: white;
+
+
+
+}
+
+.content-with-image .card-inner .middle .september {
+
+    display: flex;
+    padding: 10px;
+
+    border-bottom: solid;
+}
+
+.content-with-image .card-inner .middle .september .sold {
+    margin-left: 16px;
+    background-color: red;
+    color: white;
+    padding: 0px 8px;
+}
+
+.content-with-image .card-inner .middle .octobe {
+    display: flex;
+    padding: 10px;
+
+    border-bottom: solid;
+}
+
+.content-with-image .card-inner .middle .octobe .sold {
+    margin-left: 16px;
+    background-color: red;
+    color: white;
+    padding: 0px 8px;
+}
+
+.content-with-image .card-inner .middle .november {
+    display: flex;
+    padding: 10px;
+    margin-right: 20px;
+
+
+}
+
+.content-with-image .card-inner .middle .november .three {
+    background-color: black;
+    color: white;
+    margin-left: 680px;
+    padding: 3px 8px;
+    border-radius: 90px;
+
+}
+
+
+
+
+
+.content-with-image .card-inner .bottem {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.content-with-image .card-inner .bottem .content-image1 {
+
+    width: calc(33.333% - 10px);
+    margin-right: 15px;
+}
+
+.content-with-image .card-inner .bottem .content-image1 .first-content div {
+    padding-bottom: 20px;
+    padding-left: 10px;
+    background-color: white;
+
+
+
+
+}
+
+
+
+.content-with-image .card-inner .bottem .content-image2 {
+    width: calc(33.333% - 10px);
+    margin-right: 15px;
+
+}
+
+.content-with-image .card-inner .bottem .content-image2 .second-content div {
+
+    padding-bottom: 20px;
+    padding-left: 10px;
+    background-color: white;
+
+
+
+}
+
+
+
+
+.content-with-image .card-inner .bottem .content-image3 {
+    width: calc(33.333% - 10px);
+
+
+
+
+}
+
+.content-with-image .card-inner .bottem .content-image3 .third-content div {
+
+    padding-bottom: 20px;
+    padding-left: 10px;
+    background-color: white;
+    color: black;
+
+}
+
+.content-with-image .card-inner .bottem .content-image1 {
+    box-sizing: border-box;
+    margin: 15;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+
+}
+
+a {
+    text-decoration: none;
+
+}
+
+.content-with-image .card-inner .bottem .button-ticket .open-button {
+    background: black;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 4px;
+
+}
+
+.content-with-image .card-inner .bottem .button-ticket .open-button:hover {
+    background: #444;
+    /* .content-with-image end */
+
+}
+
+/* <!-- Form Popup --> */
+
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+#ticket:target {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    max-width: 700px;
+    width: 90%;
+    border-radius: 6px;
+    overflow: hidden;
+    animation: popUp 0.3s ease;
+}
+
+@keyframes popUp {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-header {
+    background: #009688;
+    color: white;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+
+}
+
+.modal-header .icon {
+    font-size: 24px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+.modal-header h2 {
+    font-weight: normal;
+    font-size: 24px;
+    background-color: #009688;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.close-top {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: white;
+    font-size: 24px;
+    padding: 30px;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.modal-body p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.modal-body label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.modal-body input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.pay-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #009688;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.pay-button:hover {
+    background: #00796b;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #f1f1f1;
+}
+
+.close-button {
+    background: red;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.close-button:hover {
+    background: darkred;
+}
+
+.help-link {
+    font-size: 14px;
+    color: #009688;
+}
+
+.help-link span {
+    text-decoration: underline;
+}
+
+/* <!-- End Form Popup --> */
+
+.contact-details {
+    padding: 50px 9px;
+
+}
+
+.contact-details .contact-details-top {
+    text-align: center;
+
+
+}
+
+.contact-details .contact-details-top h2 {
+    margin-bottom: 20px;
+
+
+}
+
+.contact-details .contact-details-top p {
+    margin-bottom: 20px;
+
+}
+
+.contact-details .contact-details-bottem h2 {
+
+
+
+
+    display: flex;
+
+
+
+}
+
+.contact-details .contact-details-bottem .icon img {
+
+    width: 20px;
+    padding-top: 3px;
+    margin-right: 20px;
+
+
+
+
+
+
+}
+
+
+
+.contact-enter {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding-top: 40px;
+}
+
+.contact-details-bottem {
+    flex: 1;
+    max-width: 300px;
+}
+
+.contact-details-bottem p {
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.contact-details-bottem i {
+    margin-right: 10px;
+    color: black;
+    width: 20px;
+    text-align: center;
+}
+
+.contact-form {
+    flex: 2;
+    max-width: 600px;
+    padding-top: 10px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    flex: 1 1 48%;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    flex: 1 1 100%;
+    height: 50px;
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-left: 500px;
+}
+
+.contact-form button:hover {
+    background-color: #333;
+}
+
+.y-image {
+
+  
+    width: 100%;
+height: 632px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    background-image: url(map.jpg);
+
+
+
+}
+footer{
+    display: flex;
+    padding-top: 70px;
+    margin: 10px;
+}
+.footer-1 a {
+     display: inline-block;
+   
+    width: 20px;
+  padding-left: 360px;
+
+}
+.footer2 a {
+    display: inline-block;
+   
+    width: 20px;
+    margin-left: 5px;
+  
+
+}
+.footer-3 a {
+     display: inline-block;
+   
+    width: 20px;
+  padding-left: 5px;
+
+}
+.end  {
+    padding-left: 350px;
+}
+
+
+
+

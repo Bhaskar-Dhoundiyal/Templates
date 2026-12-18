@@ -1,0 +1,355 @@
+* {
+    padding: 0;
+    margin: 0;
+     box-sizing: border-box;
+
+
+
+}
+
+body {
+    background-color: #f1f1f1;
+   
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    padding: 0px 20px;
+    margin: 0 auto;
+}
+
+
+
+img {
+    width: 100%;
+    border: none;
+    vertical-align: middle;
+    display: block;
+}
+
+.page-head .container .inner-wrap {
+    text-align: center;
+    margin-top: 50px;
+
+}
+
+.page-head .container .inner-wrap h1 {
+    margin-bottom: 20px;
+    font-size: xx-large;
+}
+
+.page-head .container .inner-wrap p {
+    font-size: large;
+}
+
+.page-head .container .inner-wrap span {
+    background-color: black;
+    color: white;
+    padding: 2px 8px;
+    font-size: 15px;
+}
+
+.bottom .inner-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.bottom .inner-wrap .left-side {
+    width: calc(65% - 30px);
+    margin-top: 50px;
+}
+
+.bottom .inner-wrap .left-side .content-first {
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content {
+    font-family: "Raleway", sans-serif;
+
+
+
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content {
+    padding: 18px;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content {
+    background-color: white;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-head {
+    font-size: 24px;
+    margin: 10px 0px;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-head h5 {
+    font-size: 18px;
+    margin: 10px 0px;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-head h5>span {
+    opacity: 0.60;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-end {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    align-items: center;
+
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-end button {
+    padding: 15px 28px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-end button:hover {
+    background-color: #f1f1f1;
+    border-color: #999;
+}
+
+.bottom .inner-wrap .left-side .content-first .image-content .content-end div>p>span {
+    padding: 0px 8px;
+    background-color: black;
+    color: white;
+}
+
+.bottom .inner-wrap .left-side .content-second {
+    margin-top: 50px;
+
+}
+
+.bottom .inner-wrap .left-side .content-second {
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content {
+    font-family: "Raleway", sans-serif;
+
+
+
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content {
+    padding: 18px;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content {
+    background-color: white;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-head {
+    font-size: 24px;
+    margin: 10px 0px;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-head h5 {
+    font-size: 18px;
+    margin: 10px 0px;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-head h5>span {
+    opacity: 0.60;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-end {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    align-items: center;
+
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-end button {
+    padding: 15px 28px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-end button:hover {
+    background-color: #f1f1f1;
+    border-color: #999;
+}
+
+.bottom .inner-wrap .left-side .content-second .image-content .content-end div>p>span {
+    padding: 4px 12px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+
+}
+
+.bottom .inner-wrap .right-side {
+    width: calc(35% - 30px);
+    margin-top: 50px;
+}
+
+.bottom .inner-wrap .right-side .content-first {
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+}
+
+.bottom .inner-wrap .right-side .content-first .image-content .content {
+    padding: 15px;
+    background-color: white;
+    color: black;
+}
+
+.bottom .inner-wrap .right-side .content-first .image-content .content h2 {
+    margin-top: 8px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+
+}
+
+.bottom .inner-wrap .right-side .content-first .image-content .content p {
+    margin-top: 8px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+
+}
+
+.bottom .inner-wrap .right-side .content-second {
+    margin-top: 40px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.bottom .inner-wrap .right-side .content-second .image-content .head {
+    padding: 30px;
+    font-size: 20px;
+}
+
+
+.bottom .inner-wrap .right-side .content-second  .image-content .content-second-one {
+    display: flex;
+   
+    flex-wrap: wrap;
+    padding: 10px;
+    gap: 20px;
+    border-bottom: 1px solid;
+    background-color: white;
+}
+.bottom .inner-wrap .right-side .content-second  .image-content .content-second-one .left-side {
+    width: 50px;
+    margin-top: 0px;
+    
+}
+.bottom .inner-wrap .right-side .content-second  .image-content .content-second-one .right-side{
+    width: calc(100% - 120px);
+    margin-top: 0px;
+}
+.bottom .inner-wrap .right-side .content-second  .image-content .content-second-one .right-side h4 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+.bottom .inner-wrap .right-side .content-second  .image-content .content-second-one:hover{
+    background-color: lightgray;
+}
+.bottom .inner-wrap .right-side .content-third .only-Tags {
+        box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+
+}
+.bottom .inner-wrap .right-side .content-third .only-Tags .head {
+   
+    margin-top: 40px;
+   
+     padding: 15px;
+}
+
+
+.bottom .inner-wrap .right-side .content-third .only-Tags .all-Tags span{
+    padding: 3px;
+    margin: 3px;
+    background-color:#f1f1f1;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+.bottom .inner-wrap .right-side .content-third .only-Tags .all-Tags {
+
+     
+ background-color: white;
+}
+.page-end .inner-wrap  {
+    padding-top: 30px;
+    background-color: #616161;
+    padding-bottom: 30px;
+    margin-top: 60px;
+}
+
+.page-end .inner-wrap .button button {
+    padding: 12px 24px;
+    
+    background-color: black;
+    color: white;
+    border: none;
+    
+}
+.page-end .inner-wrap .button .first-button {
+    margin-left: 30px;
+    color: white;
+    opacity: 0.3;
+    cursor: not-allowed;
+} 
+.page-end .inner-wrap .button .first-button:hover {
+    background-color: #fff;
+    color: black;
+}
+.page-end .inner-wrap .button .second-button {
+    cursor: pointer;
+}
+.page-end .inner-wrap .button .second-button:hover {
+    background-color: #fff;
+    color: black;
+}
+.page-end .inner-wrap .end {
+    padding-top: 30px;
+    margin-left: 30px;
+    color: white;
+}
+.page-end .inner-wrap .end a {
+   
+    color: white;
+}
+@media (max-width: 800px) {
+        .bottom .inner-wrap{
+            gap: 0;
+            display: block;
+        }
+    .bottom .inner-wrap .left-side {
+width: 100%;
+
+    }
+
+    .bottom .inner-wrap .right-side {
+width: 100%;
+    }
+}
+@media (max-width: 400px) {
+   .bottom .inner-wrap .left-side .content-second .image-content .content-end button {
+    padding: 5px 15px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid;
+}
+.bottom .inner-wrap .left-side .content-first .image-content .content-end button {
+    padding: 5px 15px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid;
+}
+
+}
+            
+    

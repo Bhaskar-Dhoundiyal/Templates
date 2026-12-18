@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+}
+
+.menu-icon {
+  display: inline-block;
+  cursor: pointer;
+  padding: 16px;
+}
+
+.menu-icon div {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  margin: 5px 0;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.side-menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: white;
+  overflow-x: hidden;
+  transition: 0.3s;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+}
+
+.side-menu a,
+.side-menu label.close-menu {
+  display: block;
+  padding: 20px;
+  text-decoration: none;
+  font-size: 24px; /* Same font size as screenshot */
+  color: black;
+}
+
+.side-menu a:hover {
+  background-color: #f1f1f1;
+}
+
+.close-menu {
+  background: #ccc;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+#menu-toggle:checked ~ .side-menu {
+  width: 300px; /* Matches screenshot width */
+}
+</style>
+</head>
+<body>
+
+<!-- Hidden checkbox -->
+<input type="checkbox" id="menu-toggle">
+
+<!-- Hamburger icon -->
+<label for="menu-toggle" class="menu-icon">
+  <div></div>
+  <div></div>
+  <div></div>
+</label>
+
+<!-- Side Menu -->
+<div class="side-menu">
+  <!-- Close Menu button -->
+  <label for="menu-toggle" class="close-menu">Close Menu</label>
+  <a href="#">Food</a>
+  <a href="#">About</a>
+</div>
+
+</body>
+</html>
